@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiyoshi Watanabe | Desarrollador Frontend</title>
+<meta name="description" content="Portafolio de Kiyoshi Watanabe: proyectos con React, Next.js, TypeScript y Python.">
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f9;--card:#fff;--fg:#14171f;--mut:#596070;--line:#dde0e7;--ac:#2746d8;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1117;--card:#181b24;--fg:#eef0f6;--mut:#a4abbd;--line:#2b303d;--ac:#8c9eff;--on:#0f1117}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:860px;margin:auto;padding:0 20px}
+a{color:var(--ac)}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:20px}
+nav a{margin-left:16px;text-decoration:none}
+header{padding:72px 0 48px}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;letter-spacing:-.02em;margin-bottom:16px}
+header p{max-width:560px;color:var(--mut);margin-bottom:24px}
+.btn{display:inline-block;background:var(--ac);color:var(--on);padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.alt{background:none;color:var(--ac);border:1px solid var(--ac)}
+h2{font-size:1.4rem;margin:40px 0 16px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:20px}
+article img{width:100%;border-radius:8px;border:1px solid var(--line);margin-bottom:16px}
+article ul{padding-left:20px;margin:10px 0 16px}
+.tags span{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:2px 12px;margin:0 6px 8px 0;font-size:.85rem;color:var(--mut)}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:28px 0 48px}
+</style></head><body>
+<div class="w">
+<nav><strong>Kiyoshi Watanabe</strong><div><a href="#proyectos">Proyectos</a><a href="#sobre">Sobre mí</a><a href="#contacto">Contacto</a></div></nav>
+<header>
+<h1>Desarrollo web con React y Next.js</h1>
+<p>Soy estudiante de Ingeniería de Software en la UPC, en Lima. Construyo interfaces web, integro APIs y automatizo tareas con Python. Busco prácticas preprofesionales en desarrollo frontend.</p>
+<a class="btn" href="#proyectos">Ver proyectos</a><a class="btn alt" href="https://github.com/Y0SHIK11">GitHub</a>
+</header>
+<main>
+<h2 id="proyectos">Proyectos</h2>
+<article>
+<img src="catalogo.png" alt="Captura del catálogo ecommerce" onerror="this.remove()">
+<h3>Catálogo ecommerce con asistente IA</h3>
+<p>Catálogo web mobile-first que lleva al cliente desde elegir productos hasta enviar su pedido.</p>
+<ul><li>Cálculo automático del carrito y del delivery.</li><li>Asistente con la API de Groq y un motor local de respaldo basado en presupuesto.</li><li>Envío del pedido formateado a WhatsApp.</li></ul>
+<div class="tags"><span>Next.js 16</span><span>TypeScript</span><span>Tailwind CSS</span><span>Groq API</span><span>Vercel</span></div>
+<a class="btn" href="https://catalogo-demo-ebon.vercel.app/">Ver demo</a>
+</article>
+<article>
+<img src="prospeccion.png" alt="Captura del tablero de prospección" onerror="this.remove()">
+<h3>Automatización y prospección en Python</h3>
+<p>Herramienta que convierte datos desordenados de Excel en un tablero web fácil de revisar.</p>
+<ul><li>Extracción y normalización de números telefónicos.</li><li>Deduplicación automática de registros.</li><li>Tablero interactivo con filtros y persistencia en localStorage.</li></ul>
+<div class="tags"><span>Python</span><span>openpyxl</span><span>HTML</span><span>JavaScript</span></div>
+</article>
+<h2 id="sobre">Sobre mí</h2>
+<p>Estoy en nivel de 3.º año o superior tras trasladarme desde la PUCP. Trabajo con Git y GitHub, Scrum y QA testing manual. Hablo español (nativo), inglés (avanzado), japonés (intermedio) y francés (básico).</p>
+<div class="tags" style="margin-top:12px"><span>React</span><span>Next.js</span><span>TypeScript</span><span>JavaScript</span><span>Tailwind CSS</span><span>APIs REST</span><span>Python</span><span>C++</span><span>C</span></div>
+</main>
+<footer id="contacto">
+<h2 style="margin-top:0">Contacto</h2>
+<a class="btn" href="mailto:kiyoshiwc05@gmail.com">kiyoshiwc05@gmail.com</a><a class="btn alt" href="https://www.linkedin.com/in/kiyoshi-watanabe-dev/">LinkedIn</a>
+</footer>
+</div></body></html>
